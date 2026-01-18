@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="20" fill="#0f172a"/>
+  <g transform="translate(20, 15)">
+    <!-- Jetpack Man -->
+    <ellipse cx="30" cy="25" rx="12" ry="14" fill="url(#grad)"/>
+    <!-- Visor -->
+    <ellipse cx="30" cy="22" rx="8" ry="6" fill="#1e293b"/>
+    <ellipse cx="30" cy="22" rx="6" ry="4" fill="#10b981" opacity="0.5"/>
+    <!-- Body -->
+    <rect x="22" y="38" width="16" height="20" rx="3" fill="url(#grad)"/>
+    <!-- Jetpack -->
+    <rect x="12" y="40" width="8" height="16" rx="2" fill="#f59e0b"/>
+    <rect x="40" y="40" width="8" height="16" rx="2" fill="#f59e0b"/>
+    <!-- Flames -->
+    <path d="M16 56 L12 72 L20 72 Z" fill="#ef4444" opacity="0.9"/>
+    <path d="M44 56 L40 72 L48 72 Z" fill="#ef4444" opacity="0.9"/>
+    <path d="M16 58 L14 68 L18 68 Z" fill="#fbbf24"/>
+    <path d="M44 58 L42 68 L46 68 Z" fill="#fbbf24"/>
+  </g>
+</svg>
